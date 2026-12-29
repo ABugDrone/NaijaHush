@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">NaijaHush</string>
+    <string name="app_tagline">Silent Nigerian Call Shield</string>
+    <string name="splash_community_phrase">Dem dey mix am</string>
+    <string name="company_name">Dronebug Technologies &amp; Services</string>
+    <string name="company_slogan">Precision systems with simplified workflows</string>
+    <string name="company_website">https://www.dronebugtech.shop</string>
+    <string name="company_website_label">www.dronebugtech.shop</string>
+
+    <string name="nav_shield">Shield</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_unknown">Unknown</string>
+    <string name="nav_about">About</string>
+
+    <string name="status_active_title">Silent Shield Active</string>
+    <string name="status_active_desc">Unwanted calls are quietly sent to voicemail or busy tone and left as missed. No popups or alerts.</string>
+    <string name="status_setup_title">Turn On Call Protection</string>
+    <string name="status_setup_desc">Allow NaijaHush to guard your phone so blocked Nigerian numbers are silenced automatically.</string>
+    <string name="status_legacy_title">Newer Phone Needed</string>
+    <string name="status_legacy_desc">Your blocked list is ready. Automatic silent blocking needs a newer version of Android.</string>
+    <string name="btn_enable_screening">Turn On Protection</string>
+    <string name="btn_open_settings">Call Protection Settings</string>
+    <string name="btn_add_rule">Add Number</string>
+    <string name="btn_test_pattern">Check Number</string>
+    <string name="btn_copy_prefixes">Copy List</string>
+    <string name="btn_share_rules">Share List</string>
+    <string name="btn_restore_defaults">Restore Defaults</string>
+    <string name="btn_visit_website">Visit Dronebug Website</string>
+
+    <string name="metric_default_rules">Nigeria Default</string>
+    <string name="metric_custom_rules">Custom</string>
+    <string name="metric_active_total">Active</string>
+    <string name="metric_offline_badge">100% Offline</string>
+
+    <string name="section_default_prefixes">Default Nigerian Numbers</string>
+    <string name="section_default_prefixes_sub">Built-in protection ready right away — works without internet</string>
+    <string name="section_sms_note_title">Text Message Filtering</string>
+    <string name="section_sms_note_body">Your phone keeps text messages protected inside your Messages app. Copy your blocked list below and paste it into your Messages spam filter anytime.</string>
+
+    <string name="search_rules_hint">Search number, pattern, or note…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_default">Nigeria Default</string>
+    <string name="filter_custom">Custom</string>
+    <string name="filter_active">Active</string>
+    <string name="empty_rules_title">No matching numbers</string>
+    <string name="empty_rules_desc">Try another search or tap Add Number to block someone new.</string>
+
+    <string name="sheet_add_title">Block a Number</string>
+    <string name="sheet_edit_title">Edit Blocked Number</string>
+    <string name="pick_from_contacts">Contacts</string>
+    <string name="open_call_history">Call Log</string>
+    <string name="paste_number">Paste</string>
+    <string name="mode_exact">Exact</string>
+    <string name="mode_prefix">Starts With</string>
+    <string name="mode_wildcard">Pattern (x)</string>
+    <string name="field_pattern_label">Number or Pattern</string>
+    <string name="field_pattern_hint_exact">e.g. 08012345678 or +2348012345678</string>
+    <string name="field_pattern_hint_prefix">e.g. +23420 or 0700123</string>
+    <string name="field_pattern_hint_wildcard">Use x for any digit 0–9, e.g. 020xxxxxxxx</string>
+    <string name="field_label">Note (optional)</string>
+    <string name="field_label_hint">e.g. Spam caller, Sales call</string>
+    <string name="btn_save_rule">Save Number</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+
+    <string name="tester_title">Check a Number</string>
+    <string name="tester_desc">See whether a phone number is blocked by your current list. Nothing leaves your phone.</string>
+    <string name="tester_input_label">Phone number to check</string>
+    <string name="tester_input_hint">e.g. 02048291034 or +2347001239999</string>
+    <string name="tester_match_result">Would be silenced (busy / voicemail)</string>
+    <string name="tester_no_match_result">Not blocked — call would ring normally</string>
+
+    <string name="unknown_log_title">Unknown Caller Log</string>
+    <string name="unknown_log_subtitle">Private or hidden calls seen on this phone</string>
+    <string name="unknown_log_empty_title">No hidden numbers revealed yet.</string>
+    <string name="unknown_log_empty_desc">When a hidden or private call arrives and the network passes any number or name along, it will appear here with the date and time.</string>
+    <string name="unknown_log_note_title">How hidden numbers work</string>
+    <string name="unknown_log_note_body">When a caller hides their number through their mobile network, the network removes the number before it reaches your phone, so no offline app can uncover it. If a network still sends a hidden caller\'s number or name behind the scenes, NaijaHush saves it here automatically.</string>
+    <string name="unknown_log_clear">Clear All</string>
+    <string name="unknown_log_block_action">Block</string>
+    <string name="unknown_log_not_sent">Number withheld by mobile network</string>
+
+    <string name="about_offline_title">Made to Work Offline</string>
+    <string name="about_offline_body">NaijaHush never connects to the internet. Your blocked list stays safely on your own phone and works even with no data or Wi-Fi.</string>
+    <string name="about_how_title">How Silent Blocking Works</string>
+    <string name="about_step_1_title">Instant Check on Arrival</string>
+    <string name="about_step_1_desc">Incoming calls are checked right on your phone against your active +234 and 0-prefix numbers.</string>
+    <string name="about_step_2_title">Busy Tone or Voicemail</string>
+    <string name="about_step_2_desc">Blocked callers hear a busy tone or reach voicemail without ringing your phone.</string>
+    <string name="about_step_3_title">Quiet &amp; Clean</string>
+    <string name="about_step_3_desc">Blocked calls stay quietly as missed calls in your phone app — no noisy popups or alerts here.</string>
+    <string name="about_version_label">Version 1.0 • Works Offline</string>
+
+    <string name="msg_copied">Blocked list copied</string>
+    <string name="msg_no_contact_number">No phone number found for that contact</string>
+    <string name="msg_clipboard_empty">Nothing to paste yet</string>
+    <string name="msg_cannot_open_call_log">Copy a number from your Phone app, then tap Paste</string>
+    <string name="msg_cannot_open_browser">No browser available to open website</string>
+
+    <string name="cd_app_logo">NaijaHush logo shield with Nigerian network waves</string>
+    <string name="cd_delete_rule">Delete number</string>
+    <string name="cd_edit_rule">Edit number</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_clear_unknown_log">Clear unknown caller log</string>
+    <string name="cd_delete_log_entry">Remove entry</string>
+</resources>

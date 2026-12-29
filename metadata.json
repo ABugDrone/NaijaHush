@@ -1,0 +1,6 @@
+{
+  "name": "NaijaHush",
+  "description": "Offline Nigerian spam call blocker by Dronebug Technologies & Services. Silently filters +23420, +234700123, 020xxxxxxxx, 0700123xxxx and custom rules with zero internet connectivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
